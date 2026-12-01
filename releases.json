@@ -1,24 +1,24 @@
 {
- "version": 1007,
- "created": "2026-11-24T00:20:39Z",
+ "version": 1008,
+ "created": "2026-12-01T21:57:28Z",
  "release": {
-  "app": "0.4.12",
-  "notes": "Движок обновлён до sing-box-lx 1.14.4-lx.36 (исправления гонок и остановки WireGuard приходят из самого движка). brodctl rules import и profiles import читают файлы из Windows PowerShell и Блокнота (UTF-8 с BOM, UTF-16). Диагностический отчёт называет Windows 11 по номеру сборки. English: engine updated to sing-box-lx 1.14.4-lx.36; brodctl imports accept BOM/UTF-16 files; the report names Windows 11.",
+  "app": "0.5.0",
+  "notes": "0.5.0: WARP в трёх режимах (WireGuard, AmneziaWG со своим профилем, MASQUE) с подбором под сеть; обход DPI (desync) с автоподбором; QUIC Opener; сборка для Android TV (BETA); закрытые права каталога состояния на Windows; интерфейс по-русски целиком; фильтры узлов с прокруткой и сбросом; исправлена проверка узлов hysteria2 и tuic (они ложно считались мёртвыми); автозамена выбирает лучший узел. Полный список: CHANGELOG.md на странице релиза. English: WARP in three modes (WireGuard, AmneziaWG with your own profile, MASQUE) with a per-network pick; DPI bypass (desync) with auto pick; QUIC Opener; Android TV build (BETA); locked-down state directory on Windows; fully Russian UI; node filters that scroll and reset; fixed hysteria2 and tuic probes (wrongly reported dead); automatic replacement picks the best node. Full list: CHANGELOG.md on the release page.",
   "assets": {
    "android-arm64": {
-    "url": "https://github.com/dqzaexxpess/brod/releases/download/v0.4.12/brod-0.4.12-android-arm64.apk",
-    "sha256": "586b4b76a549b91e39a528d7be9aa5db43039610aca52cdfd627d025d6fc02a5",
-    "size": 94563411
+    "url": "https://github.com/dqzaexxpess/brod/releases/download/v0.5.0/brod-0.5.0-android-arm64.apk",
+    "sha256": "6b5074b6cdbb44768f3d11eee3fc46bfda7cfc064501ce0c1e93d47ccdfa2a2f",
+    "size": 96485112
    },
    "linux-amd64": {
-    "url": "https://github.com/dqzaexxpess/brod/releases/download/v0.4.12/brod-0.4.12-linux-amd64.tar.gz",
-    "sha256": "30c27c86714d02f109086ad92411694dd9a5d960b28fa9f700b017d9007d4e6a",
-    "size": 59235498
+    "url": "https://github.com/dqzaexxpess/brod/releases/download/v0.5.0/brod-0.5.0-linux-amd64.tar.gz",
+    "sha256": "216ae53e95a043d7565cfc90b460a957ad9e060da05f1a498e72623916ea4b3c",
+    "size": 60363329
    },
    "windows-amd64": {
-    "url": "https://github.com/dqzaexxpess/brod/releases/download/v0.4.12/brod-0.4.12-windows-amd64.zip",
-    "sha256": "1d5e2579e3f727d9049569da8fb4f82ab01592bbc12191e00bf6e639817e39eb",
-    "size": 59090302
+    "url": "https://github.com/dqzaexxpess/brod/releases/download/v0.5.0/brod-0.5.0-windows-amd64.zip",
+    "sha256": "31910dde38e01fe10121378694cd75bb6767674b0b0ca909ee4e04e02f3fdfc5",
+    "size": 60320368
    }
   }
  }

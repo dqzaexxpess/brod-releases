@@ -1,0 +1,15 @@
+{
+ "version": 1,
+ "created": "2026-12-01T21:57:38Z",
+ "release": {
+  "app": "0.5.0",
+  "notes": "0.5.0 BETA для Android TV: управление пультом, отдельная сборка; на реальных телевизорах проверена мало. English: 0.5.0 BETA for Android TV: remote-control navigation, a separate build; little tested on real TVs.",
+  "assets": {
+   "android-tv-arm64": {
+    "url": "https://github.com/dqzaexxpess/brod/releases/download/v0.5.0/brod-0.5.0-beta-android-tv-arm64.apk",
+    "sha256": "7ac159c594ea8fa015ffcc8f6582f8edbd840b00ade7d92bf069dc990b90984f",
+    "size": 96475829
+   }
+  }
+ }
+}
